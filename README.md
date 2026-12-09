@@ -65,7 +65,7 @@ python -m http.server 8765
 © OpenStreetMap contributors · Sentinel-2 cloudless by EOX IT Services GmbH (Copernicus Sentinel data 2020).
 
 ## היסטוריית גירסאות
-**גירסה פעילה כרגע: v015.** פירוט מלא ב-[VERSIONS.md](VERSIONS.md).
+**גירסה פעילה כרגע: v016.** פירוט מלא ב-[VERSIONS.md](VERSIONS.md).
 
 | גירסה | תאריך | מה נוסף |
 |---|---|---|
