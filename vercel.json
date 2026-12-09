@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/versions/v018.html"
+      "destination": "/versions/v020.html"
     }
   ]
 }
